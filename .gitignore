@@ -102,3 +102,6 @@ dist
 
 # TernJS port file
 .tern-port
+
+/Manuals_and_Articles/LOCAL_IMAGES/
+.gitignore
